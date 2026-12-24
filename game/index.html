@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qingyun — Open World</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0d1b16; overflow: hidden;
+    font-family: Georgia, "Times New Roman", serif; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center;
+    background: radial-gradient(120% 120% at 50% 0%, #1d3a2c 0%, #0d1b16 70%); }
+  canvas { width: min(100vw, calc(100vh * 1.6)); height: auto; aspect-ratio: 8 / 5;
+    border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55); cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script src="src/world.js"></script>
+<script src="src/entities.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
